@@ -160,6 +160,27 @@ a:after {
     margin-top: 8px; /* A little spacing between the image and the nav */
 }
 
+.portrait-block {
+    margin: 0;
+    max-width: 250px;
+    text-align: center;
+}
+
+.portrait-block .portrait-image {
+    margin: 8px auto 0;
+}
+
+.portrait-quote {
+    margin: 10px 0 0;
+    font-size: 0.78rem;
+    line-height: 1.4;
+    color: var(--muted-color);
+}
+
+.portrait-quote-author {
+    white-space: nowrap;
+}
+
 .profile-description {
     flex: 1; /* Allows the sentence to take up remaining horizontal space */
 }
