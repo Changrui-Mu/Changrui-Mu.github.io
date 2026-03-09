@@ -357,3 +357,59 @@ p {
     display: inline-block;
     text-align: left; /* Keep the poem's text alignment to the left, but centered overall */
 }
+
+/* ── Mobile responsive ─────────────────────────────────────────── */
+@media (max-width: 640px) {
+    .container {
+        margin: 24px auto 48px;
+        padding: 0 16px;
+    }
+
+    .site-header-main {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .site-title {
+        font-size: 1.7rem;
+    }
+
+    .site-nav {
+        gap: 8px;
+    }
+
+    .profile-section {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .portrait-block {
+        max-width: 160px;
+        align-self: center;
+    }
+
+    .job-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+    }
+
+    .company-name {
+        margin-left: 0;
+    }
+
+    .job-details {
+        padding-left: 0;
+    }
+
+    .popup {
+        width: calc(100vw - 48px);
+        max-width: 340px;
+    }
+
+    .main-content {
+        font-size: 1em;
+    }
+}
