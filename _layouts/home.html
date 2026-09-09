@@ -17,21 +17,18 @@
             <div class="site-header-main">
                 <div class="site-identity">
                     <h1 class="site-title">Changrui Mu</h1>
-                    <p class="site-tagline">Cryptography · Machine Learning · Theory</p>
+                    <p class="site-tagline">Cryptography and its connections to trustworthy machine learning</p>
+                    <p class="site-contact">Computer Science Department, Carnegie Mellon University<br>
+                        changruimu [at] cmu.edu</p>
                 </div>
                 <nav class="site-nav">
-                    <a href="/">Home</a>
+                    <a href="#top">About</a>
+                    <a href="#publications">Publications</a>
+                    <a href="#talks">Talks</a>
                     <a href="https://github.com/Ch40gRv1-Mu" target="_blank">GitHub</a>
-                    <a href="poems/poems">Poems</a>
-                    <a id="contactBtn" href="javascript:void(0);" onclick="showPopup()">Contact</a>
                 </nav>
             </div>
         </header>
-
-        <div id="contactPopup" class="popup">
-            <span class="popupCloseBtn" onclick="closePopup()">&times;</span>
-            <p>My email: <span id="emailText">changrui.mu@u.nus.edu</span> <button onclick="copyToClipboard()">Copy</button></p>
-        </div>
 
         <div id="mvPopup" class="popup">
             <span class="popupCloseBtn" onclick="closeMvPopup()">&times;</span>
@@ -47,20 +44,11 @@
                 <div class="profile-section">
                     <figure class="portrait-block">
                         <img src="assets/mu.png" alt="Changrui Mu" class="portrait-image">
-                        <figcaption class="portrait-quote">"Keep working on it and don't let people tell you it's nonsense if you can't see why it's nonsense." <span class="portrait-quote-author"><br>-Geoffrey Hinton</span></figcaption>
                     </figure>
                     <div class="profile-description">
-                        <p>I am a first-year PhD student in the Computer Science Department at CMU, where I am fortunate to be advised by <a href="https://elaineshi.com/" target="_blank" style="font-size: inherit;">Elaine Shi</a>. I’m interested in cryptography, particularly its connections to trustworthy machine learning.</p>
+                        <p>I am a second-year PhD student in the Computer Science Department at CMU, where I am fortunate to be advised by <a href="https://elaineshi.com/" target="_blank" style="font-size: inherit;">Elaine Shi</a>. Before CMU, I was a research assistant at NUS, where I was fortunate to be advised by <a href="https://www.comp.nus.edu.sg/~prashant/" target="_blank" style="font-size: inherit;">Prashant Nalini Vasudevan</a>.</p>
 
-                        <p>I believe that good theoretical research guides practice, and applications improve lives and security. Dynamic alignment between them benefits society.</p>
-
-                        <p>Before CMU, I was a research assistant at NUS, where I was fortunate to be advised by <a href="https://www.comp.nus.edu.sg/~prashant/" target="_blank" style="font-size: inherit;">Prashant Nalini Vasudevan.</a></p>
-
-                        <div class="hero-tags">
-                            <span class="tag">Cryptography</span>
-                            <span class="tag">Machine Learning</span>
-                            <span class="tag">Theory</span>
-                        </div>
+                        <p>My research is in cryptography and its connections to trustworthy machine learning. I currently work on ownership and provenance — how to prove who trained a model, and how to prove where a piece of data came from.</p>
                     </div>
                 </div>
             </section>
@@ -73,27 +61,27 @@
                             <b>Public-Key Encryption from the MinRank Problem.</b>
                             <a href="https://eprint.iacr.org/2025/1833" target="_blank" style="font-size: inherit;">[ePrint]</a>,
                             <a href="https://arxiv.org/abs/2510.03752" target="_blank" style="font-size: inherit;">[arXiv]</a><br>
-                            Rohit Chatterjee, Changrui Mu, Prashant Nalini Vasudevan.<br>
+                            Rohit Chatterjee, <em>Changrui Mu</em>, Prashant Nalini Vasudevan.<br>
                             Eurocrypt 2026
                         </li>
                         <li>
                             <b>Decentralized Data Archival: New Definitions and Constructions.</b>
                             <a href="https://eprint.iacr.org/2025/969" target="_blank" style="font-size: inherit;">[ePrint]</a><br>
-                            Elaine Shi, Rose Silver, Changrui Mu (randomized order).<br>
+                            Elaine Shi, Rose Silver, <em>Changrui Mu</em> (randomized order).<br>
                             ITCS 2026.
                         </li>
                         <li>
                             <b>Strong Batching for Non-interactive Statistical Zero-Knowledge.</b>
                             <a href="https://eccc.weizmann.ac.il/report/2024/024" target="_blank" style="font-size: inherit;">[ECCC]</a>,
                             <a href="https://eprint.iacr.org/2024/229" target="_blank" style="font-size: inherit;">[IACR]</a><br>
-                            Changrui Mu, Shafik Nassar, Ron D. Rothblum, Prashant Nalini Vasudevan.<br>
+                            <em>Changrui Mu</em>, Shafik Nassar, Ron D. Rothblum, Prashant Nalini Vasudevan.<br>
                             EUROCRYPT 2024.
                         </li>
                         <li>
                             <b>Instance-Hiding Interactive Proofs.</b>
                             <a href="https://eccc.weizmann.ac.il/report/2024/100/" target="_blank" style="font-size: inherit;">[ECCC]</a>,
                             <a href="https://eprint.iacr.org/2024/776" target="_blank" style="font-size: inherit;">[IACR]</a><br>
-                            <a id="mvBtn" href="javascript:void(0);" onclick="showMvPopup()" style="font-size: inherit;">Changrui Mu, Prashant Nalini Vasudevan</a><br>
+                            <a id="mvBtn" href="javascript:void(0);" onclick="showMvPopup()" style="font-size: inherit; color: inherit; text-decoration: none;"><em>Changrui Mu</em>, Prashant Nalini Vasudevan</a><br>
                             TCC 2024, Invited to and Accepted by Journal of Cryptology
                         </li>
                     </ul>
@@ -105,7 +93,7 @@
                 <div class="main-content">
                     <p>
                         I was fortunate to be supervised by <a href="https://www.comp.nus.edu.sg/~prashant/" target="_blank" style="font-size: inherit;">Dr. Prashant Nalini Vasudevan</a> in my undergraduate final year project, and our research continued focusing on interactive proofs for the past two years. In the summer of 2023, I had the honor of being hosted by <a href="https://csaws.cs.technion.ac.il/~rothblum/" target="_blank" style="font-size: inherit;">Dr. Ron D. Rothblum</a> at Technion as visiting student researcher, focusing on statistical zero-knowledge proofs.
-                        In addition to my research endeavors, I have a passion for teaching and disseminating knowledge. I serve as the lead Teaching Assistant for <a href="https://nusmods.com/courses/CS3235/computer-security" style="font-size: inherit;">CS3235 Computer Security</a> under the guidance of <a href="https://www.comp.nus.edu.sg/~reza/" target="_blank" style="font-size: inherit;">Dr. Reza Shokri</a> and for <a href="https://nusmods.com/courses/CS4236/cryptography-theory-and-practice" target="_blank" style="font-size: inherit;">CS4236 Cryptography Theory and Practice</a> instructed by <a href="https://www.comp.nus.edu.sg/~prashant/" target="_blank" style="font-size: inherit;">Dr. Prashant Nalini Vasudevan</a>.
+                        In addition to my research endeavors, I have a passion for teaching and disseminating knowledge. I served as the lead Teaching Assistant for <a href="https://nusmods.com/courses/CS3235/computer-security" style="font-size: inherit;">CS3235 Computer Security</a> under the guidance of <a href="https://www.comp.nus.edu.sg/~reza/" target="_blank" style="font-size: inherit;">Dr. Reza Shokri</a> and for <a href="https://nusmods.com/courses/CS4236/cryptography-theory-and-practice" target="_blank" style="font-size: inherit;">CS4236 Cryptography Theory and Practice</a> instructed by <a href="https://www.comp.nus.edu.sg/~prashant/" target="_blank" style="font-size: inherit;">Dr. Prashant Nalini Vasudevan</a>. At CMU, I am a teaching assistant for 46-912 Cryptocurrency and Blockchain: Theory to Practice, instructed by <a href="https://elaineshi.com/" target="_blank" style="font-size: inherit;">Prof. Elaine Shi</a>.
                     </p>
                 </div>
             </section>
@@ -137,9 +125,8 @@
                         Asiacrypt 2025 ·
                         ITC 2025 ·
                         Eurocrypt 2026 ·
-                         2026 ·
                         ICALP 2026 ·
-                        Crypto 2026 ·
+                        Crypto 2026
                     </p>
                 </div>
             </section>
@@ -176,17 +163,13 @@
                 </div>
             </section>
         </main>
+
+        <footer class="site-footer">
+            <a href="/poems/poems">Poems</a>
+        </footer>
     </div>
 
     <script>
-        function showPopup() {
-            document.getElementById("contactPopup").style.display = "block";
-        }
-
-        function closePopup() {
-            document.getElementById("contactPopup").style.display = "none";
-        }
-
         function showMvPopup() {
             document.getElementById("mvPopup").style.display = "block";
             document.getElementById("hiddenImageContainer").style.display = "block";
@@ -194,16 +177,6 @@
 
         function closeMvPopup() {
             document.getElementById("mvPopup").style.display = "none";
-        }
-
-        function copyToClipboard() {
-            const textArea = document.createElement("textarea");
-            textArea.value = document.getElementById("emailText").textContent;
-            document.body.appendChild(textArea);
-            textArea.select();
-            document.execCommand("Copy");
-            textArea.remove();
-            alert("Email copied to clipboard!");
         }
     </script>
 </body>

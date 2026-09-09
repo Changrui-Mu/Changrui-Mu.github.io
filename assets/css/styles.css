@@ -41,6 +41,21 @@ body {
     font-size: 0.95rem;
 }
 
+.site-contact {
+    margin-top: 8px;
+    color: var(--muted-color);
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.site-footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid #e5e7eb;
+    font-size: 0.85rem;
+    color: var(--muted-color);
+}
+
 .site-nav {
     display: flex;
     flex-wrap: wrap;
@@ -247,7 +262,7 @@ p {
 }
 
 .experience-section {
-    font-family: 'Noto Serif JP', serif; /* Or any other font you prefer */
+    font-size: 1.12em;
 }
 
 .job {

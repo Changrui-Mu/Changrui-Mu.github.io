@@ -19,9 +19,9 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Changrui Mu
-email: changrui.mu@u.nus.edu
+email: changruimu@cmu.edu
 description: >-
-  Hi, I'm Changrui! Some chase the unknown in the cosmos, my dream is to chase the intricate enigmas nestled within the realm of cryptography and computation. Straddling the edge of what can be believed, known, proved, and solved, I navigate the intricate boundaries between the computable and the inexpressible — the limitations set by the very fabric of our existence.
+  Changrui Mu is a PhD student in the Computer Science Department at Carnegie Mellon University, advised by Elaine Shi. His research is in cryptography and its connections to trustworthy machine learning.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 linkedin_username: www.linkedin.com/in/changrui-mu/
